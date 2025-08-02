@@ -95,8 +95,8 @@ h3{
     font-size: 1.2rem;
   }
 
-  input, button {
-    font-size: 1.2rem;
+  #amount,#people, button {
+    font-size: 10px;
     padding: 0.8rem;
   }
 
